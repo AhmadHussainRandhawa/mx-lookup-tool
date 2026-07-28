@@ -3,12 +3,18 @@ package main
 import (
 	"fmt"
 	"net"
+	"os"
 	"sort"
 )
 
 func main() {
 
-	domain := "gmail.com"
+	if len(os.Args) < 2 {
+		fmt.Println("Usage: go run . <domain>")
+		return
+	}
+
+	domain := os.Args[1]
 
 	records, err := net.LookupMX(domain)
 

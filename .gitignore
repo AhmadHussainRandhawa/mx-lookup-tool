@@ -45,3 +45,7 @@ go.sum
 
 images.png
 rough.md
+
+# Local build artifacts
+mxlookup
+mxlookup.exe

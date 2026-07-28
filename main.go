@@ -19,29 +19,33 @@ func main() {
 	records, err := net.LookupMX(domain)
 
 	if err != nil {
-		panic(err)
+		fmt.Printf("MX lookup failed for %q: %v\n", domain, err)
+		return
 	}
 
 	sort.Slice(records, func(i, j int) bool {
 		return records[i].Pref < records[j].Pref
 	})
 
-	for _, record := range records {
+	fmt.Println("\nDomain:", domain)
+	fmt.Println("\nMX Records:")
 
-		fmt.Println("Host:", record.Host)
-		fmt.Println("Priority:", record.Pref)
+	for i, record := range records {
+
+		fmt.Printf("\n%d. Host: %s\n", i+1, record.Host)
+		fmt.Printf("   Priority: %d\n", record.Pref)
 
 		ips, err := net.LookupHost(record.Host)
 
 		if err != nil {
-			fmt.Println("IP lookup failed:", err)
+			fmt.Printf("   IP lookup failed: %v\n", err)
 			continue
 		}
 
-		fmt.Println("IPs:")
+		fmt.Println("   IP Addresses:")
 
 		for _, ip := range ips {
-			fmt.Println(" ", ip)
+			fmt.Printf("    - %s\n", ip)
 		}
 
 		fmt.Println()

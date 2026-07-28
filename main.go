@@ -1,8 +1,19 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"net"
+)
 
 func main() {
-	fmt.Println("Tiny MX loopup tool")
+
+	records, err := net.LookupMX("gmail.com")
+	if err != nil {
+		panic(err)
+	}
+
+	for _, record := range records {
+		fmt.Println(record.Host, record.Pref)
+	}
 
 }

@@ -5,11 +5,10 @@
 **A command-line tool that performs DNS MX lookups to discover a domain's mail servers.** *Built with Go • Sorts MX records by priority • Resolves IPv4/IPv6 addresses*
 
 <p align="center">
-  <img alt="Go" src="https://img.shields.io/badge/Go-1.XX+-00ADD8?logo=go&logoColor=white">
-  <img alt="Protocol" src="https://img.shields.io/badge/Protocol-DNS-blue">
-  <img alt="Records" src="https://img.shields.io/badge/Records-MX%20%2B%20A-success">
-  <img alt="Resolver" src="https://img.shields.io/badge/Resolver-OS%20Level-green">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-yellow">
+  <img alt="Go" src="https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white">
+  <img alt="DNS" src="https://img.shields.io/badge/DNS-MX%20Lookup-2563EB">
+  <img alt="Standard Library" src="https://img.shields.io/badge/Dependencies-None-16A34A">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-F59E0B">
 </p>
 
 </div>

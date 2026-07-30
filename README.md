@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕵️‍♂️ MX Lookup Tool 
+# MX Lookup Tool 
 
 **A command-line tool that performs DNS MX lookups to discover a domain's mail servers.** *Built with Go • Sorts MX records by priority • Resolves IPv4/IPv6 addresses*
 

@@ -52,7 +52,7 @@ It's the same process every **Mail Transfer Agent (MTA)** performs before establ
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/mx-lookup-tool.git
+git clone git@github.com:AhmadHussainRandhawa/mx-lookup-tool.git
 cd mx-lookup-tool
 ```
 
